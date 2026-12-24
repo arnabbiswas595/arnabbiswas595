@@ -1,11 +1,17 @@
 <div align="center">
 
-# Arnab Biswas
+<!-- Banner Cover -->
+<img src="https://raw.githubusercontent.com/arnabbiswas595/arnabbiswas595/main/cover.jpg" alt="Arnab Biswas Banner" width="100%" />
 
+<br>
+
+<!-- Title & Subtitle -->
+<h1>Arnab Biswas</h1>
 <p align="center">
   <b>Aspiring VLSI Engineer | Electronics & Semiconductor Technology Enthusiast</b>
 </p>
 
+<!-- Badges -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=arnabbiswas595&label=Views&color=334155&style=flat-square" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/arnab-biswas-onkon5905"><img src="https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
