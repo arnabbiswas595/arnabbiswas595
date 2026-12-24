@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Banner Cover -->
-<img src="https://raw.githubusercontent.com/arnabbiswas595/arnabbiswas595/main/cover.jpg" alt="Arnab Biswas Banner" width="100%" />
-
+<img src="https://raw.githubusercontent.com/arnabbiswas595/arnabbiswas595/main/cover.jpeg" alt="Arnab Biswas Banner" width="100%" />
 <br>
 
 <!-- Title & Subtitle -->
