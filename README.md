@@ -1,21 +1,30 @@
 <div align="center">
 
-<!-- Banner Cover -->
-<img src="https://raw.githubusercontent.com/arnabbiswas595/arnabbiswas595/main/cover.jpeg" alt="Arnab Biswas Banner" width="100%" />
+<!-- Cover Banner (replaces name header) -->
+<a href="https://github.com/arnabbiswas595">
+  <img src="https://raw.githubusercontent.com/arnabbiswas595/arnabbiswas595/main/cover.jpeg" alt="Arnab Biswas Banner" width="100%" />
+</a>
+
 <br>
 
-<!-- Title & Subtitle -->
-<h1>Arnab Biswas</h1>
-<p align="center">
-  <b>Aspiring VLSI Engineer | Electronics & Semiconductor Technology Enthusiast</b>
-</p>
-
-<!-- Badges -->
+<!-- Social & Profile Badges -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=arnabbiswas595&label=Views&color=334155&style=flat-square" alt="Profile Views" />
-  <a href="https://www.linkedin.com/in/arnab-biswas-onkon5905"><img src="https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:arnab.biswas050905@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.facebook.com/arnab.biswas.onkon5905"><img src="https://img.shields.io/badge/Facebook-1E293B?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/arnab-biswas-onkon5905"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:arnab.biswas050905@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/arnabbiswas595"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.facebook.com/arnab.biswas.onkon5905"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+</p>
+
+<!-- Quick Navigation -->
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#education">Education</a> ·
+  <a href="#technical-skills">Skills</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#areas-of-interest--roadmap">Roadmap</a> ·
+  <a href="#github-stats">Stats</a> ·
+  <a href="#connect">Connect</a>
 </p>
 
 </div>
