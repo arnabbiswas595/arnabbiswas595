@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Cover Banner (replaces name header) -->
+<!-- Cover Banner -->
 <a href="https://github.com/arnabbiswas595">
   <img src="https://raw.githubusercontent.com/arnabbiswas595/arnabbiswas595/main/cover.jpeg" alt="Arnab Biswas Banner" width="100%" />
 </a>
@@ -9,7 +9,6 @@
 
 <!-- Social & Profile Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arnabbiswas595&label=Views&color=334155&style=flat-square" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/arnab-biswas-onkon5905"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:arnab.biswas050905@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/arnabbiswas595"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -92,12 +91,15 @@
 ## GitHub Stats
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=arnabbiswas595&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnabbiswas595&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=arnabbiswas595&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+| Stats | Top Languages |
+| :---: | :---: |
+| <img height="160" src="https://github-readme-stats.vercel.app/api?username=arnabbiswas595&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" /> | <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnabbiswas595&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" /> |
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=arnabbiswas595&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+
 </div>
 
 ---
