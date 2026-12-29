@@ -91,15 +91,7 @@
 ## GitHub Stats
 
 <div align="center">
-
-| Stats | Top Languages |
-| :---: | :---: |
-| <img height="160" src="https://github-readme-stats.vercel.app/api?username=arnabbiswas595&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" /> | <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnabbiswas595&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" /> |
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=arnabbiswas595&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-
+  <img src="https://streak-stats.demolab.com?user=arnabbiswas595&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
 ---
